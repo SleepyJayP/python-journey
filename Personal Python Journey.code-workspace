@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		// Learning mode: no auto-fill, so the reps happen in Jhordan's brain.
+		// To turn it back on later, delete these lines (or set them to true).
+		"editor.inlineSuggest.enabled": false,
+		"github.copilot.enable": {
+			"*": false
+		}
+	}
+}
