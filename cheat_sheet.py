@@ -130,3 +130,12 @@ print("Done")
 #"nothing commited" = 0 save points so far
 #"git add" = step into the frame
 #"." = everything in this folder (except ignored files)
+#git remote add origin https://github.com/SleepyJayP/python-journey.git
+# "git remote" = online copies of my repo
+# "add" = save a new copy
+# "origin" = it's nickname(the standard name everyone uses)
+# "https://...git" = the actual address
+# "git remote add origin url" = save github;s address (once)
+# "git push -u origin main" = first upload
+# "git push" = every upload after that
+# "git commit -m" = take a snapshot + attach this note
