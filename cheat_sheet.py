@@ -138,4 +138,4 @@ print("Done")
 # "git remote add origin url" = save github;s address (once)
 # "git push -u origin main" = first upload
 # "git push" = every upload after that
-# "git commit -m" = take a snapshot + attach this note
+# "git commit -m "message"" = take a snapshot + attach this note
