@@ -113,6 +113,13 @@ print("Done")
 # time.sleep(300) = 300 represents how often to stop. Like the breaks.
 # Ctrl + C = ends the task, "KeyboardInterrupt" not to worry, stops it in terminal.
 
+# ==== 11. Dictionaries ====
+# "key": value = basically add to the dictionary like "cpu" = 20
+# "d["key"]| Get one value
+# "Key Error" = It's an error when a value is missing or doesnt exist, can be caught with "try/except"
+# d["key"] = ... replaces or adds
+# New keys go at the end, remember python reads top to bottom. 
+
 #==== 14. Git ==== ONLY USABLE IN TERMINAL
 # "commit" = a save point, a snapshot of your files at one moment. 
 # "history" = save file list, every commit, with a note on each.
@@ -139,3 +146,4 @@ print("Done")
 # "git push -u origin main" = first upload
 # "git push" = every upload after that
 # "git commit -m "message"" = take a snapshot + attach this note
+
