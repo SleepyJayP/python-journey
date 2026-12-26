@@ -114,11 +114,16 @@ print("Done")
 # Ctrl + C = ends the task, "KeyboardInterrupt" not to worry, stops it in terminal.
 
 # ==== 11. Dictionaries ====
-# "key": value = basically add to the dictionary like "cpu" = 20
+# "key": value = inside {} it's written "cpu": 20, and to add one later it's "readings["cpu"] = 20"
 # "d["key"]| Get one value
-# "Key Error" = It's an error when a value is missing or doesnt exist, can be caught with "try/except"
+# "Key Error" = when a key(label) is missing. (values can be anything, even 0)
 # d["key"] = ... replaces or adds
 # New keys go at the end, remember python reads top to bottom. 
+# dictionary =  A combination of labels (keys) connected to values.
+readings = {"disk": 470, "ram": 8}
+# readings is the toolbox, inside the tools box disk is a key with a value of 470, ram is also a key set to a value of 8. 
+# for key, value in d.items(): = a bundle of keys, like a meal instead of just a burger. You get the key AND the value each lap. (The loop + print puts each on its own line.)
+# d.get("key", 0) = if the key isn't recognized instead of KeyError it is replaced with a 0. 0 Serving as a failsafe.
 
 #==== 14. Git ==== ONLY USABLE IN TERMINAL
 # "commit" = a save point, a snapshot of your files at one moment. 
